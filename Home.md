@@ -9,7 +9,7 @@ Summary of helpful tutorials and beginner-level information about docker provide
 * to reattach a previous container that you started, run `docker start <container id>`
 * to get the container id, look at the output of `docker ps -a`
 * to delete a container, use `docker rm <container id>`
-* to search for public images from DockerHub, use the `search` command. For example, ` docker search lukasheinrich/` will list all the images in lukasheinrich's registry.
+* to search for public images from DockerHub, use the `search` command. For example, ` docker search lukasheinrich/` will list all the images in lukasheinrich's registry. More on the [search](https://docs.docker.com/engine/reference/commandline/search/) command.
 
 ## QuickAna Tutorial
 ### on lxplus
